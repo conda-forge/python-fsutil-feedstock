@@ -1,5 +1,5 @@
 {% set name = "python-fsutil" %}
-{% set version = "0.18.0" %}
+{% set version = "0.19.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 37d4bcff4f731fbc94566a1cc3f43817c0260d7c687d44f2ff535bb5c10c7985
+  sha256: 6c36f2d97d71b0c6cd3c58ccea622b2c78f97e708a76e37d85fd3d4d246b0e7c
 
 build:
   number: 0
